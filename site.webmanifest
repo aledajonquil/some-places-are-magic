@@ -1,0 +1,21 @@
+{
+  "name": "Some Places are Magic",
+  "short_name": "Some Places are Magic",
+  "description": "Some Places are Magic is a handmade art book by LaVon Amlee. Turn its collaged pages through a magic garden, a forest trail, the stars and dreams.",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#15241b",
+  "theme_color": "#15241b",
+  "icons": [
+    {
+      "src": "assets/icons/icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

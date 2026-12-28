@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://your-domain.example/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-cover-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-1-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-2-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-3-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-4-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-5-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-6-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-7-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-8-full.webp</image:loc></image:image>
+    <image:image><image:loc>https://your-domain.example/assets/images/some-places-are-magic-page-9-full.webp</image:loc></image:image>
+  </url>
+</urlset>
