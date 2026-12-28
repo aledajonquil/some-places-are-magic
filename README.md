@@ -9,7 +9,7 @@ Set the real web address (used by search engines and link previews):
     ./set-domain.sh https://www.example.com
 
 Upload `index.html`, `robots.txt`, `sitemap.xml`, `llms.txt`, `site.webmanifest` and `assets/` to the root of the domain.
-`img/` holds the original photos and does not need to be uploaded.
+The original full-size photos live in a local `img/` folder that Git ignores; the website does not use them.
 
 ## About the Author
 In `index.html`, search for `ABOUT THE AUTHOR` and replace the paragraph beneath it.
