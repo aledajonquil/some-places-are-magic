@@ -1,4 +1,4 @@
-# LaVonsBook
+# some-places-are-magic
 Some Places Are Magic - art book by LaVon Amlee
 
 A plain HTML website; there is nothing to build. Open `index.html` in a browser to see it.
